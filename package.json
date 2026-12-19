@@ -1,0 +1,72 @@
+{
+    "name": "dsh-image-free",
+    "version": "0.3.0",
+    "description": "DeepSeek Harness 插件（dsh-doubao-image-free 的本地增强版）：豆包 / ChatGPT / Gemini 三通道出图，豆包与 Gemini 出视频，带画廊、灵感库与 tldraw 工作台。",
+    "type": "module",
+    "main": "index.js",
+    "exports": {
+        ".": "./index.js",
+        "./client": "./client.js",
+        "./package.json": "./package.json",
+        "./locale/*.json": "./locale/*.json"
+    },
+    "dsh": {
+        "bundle": {
+            "patch": "./cordis.patch.yml"
+        },
+        "client": {
+            "platform": "web"
+        },
+        "compatibility": {
+            "dsh": ">=0.2.0-rc.2 <0.3.0",
+            "node": ">=20.18",
+            "profiles": [
+                "web",
+                "desktop"
+            ]
+        }
+    },
+    "files": [
+        "lib",
+        "locale",
+        "index.js",
+        "client.js",
+        "client.gallery.js",
+        "client.inspiration.js",
+        "client.studio.js",
+        "client.tldraw.js",
+        "cordis.patch.yml",
+        "README.md",
+        "CHANGELOG.md",
+        "LICENSE"
+    ],
+    "keywords": [
+        "dsh",
+        "dsh-plugin",
+        "deepseek-harness",
+        "doubao",
+        "image",
+        "chatgpt"
+    ],
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/zhcchao/dsh-image-free.git"
+    },
+    "homepage": "https://github.com/zhcchao/dsh-image-free#readme",
+    "bugs": {
+        "url": "https://github.com/zhcchao/dsh-image-free/issues"
+    },
+    "engines": {
+        "node": ">=20.18"
+    },
+    "dependencies": {
+        "@deepseek-ai/schemastery": "^3.18.4"
+    },
+    "peerDependencies": {
+        "@deepseek-ai/dsh-home-paths": ">=0.2.0-rc.2 <0.3.0",
+        "@deepseek-ai/dsh-settings": ">=0.2.0-rc.2 <0.3.0",
+        "@deepseek-ai/dsh-tools": ">=0.2.0-rc.2 <0.3.0",
+        "react": "^18.2.0"
+    }
+}

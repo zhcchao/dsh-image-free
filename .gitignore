@@ -1,0 +1,17 @@
+# 依赖（pnpm/npm 安装产物，不入库）
+node_modules/
+.pnpm-store/
+
+# 本地补丁脚本产生的备份
+*.pre-macos.bak
+*.bak
+*.bak-*
+
+# 编辑器与系统文件
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# 运行时产物
+*.log
