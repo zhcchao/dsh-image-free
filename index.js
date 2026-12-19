@@ -51,7 +51,7 @@ export const name = "doubao-image";
 export const inject = ["tools", "webServer", "attachments"];
 
 /** 设置页 / 路由统一前缀。Client 半硬编码同一字符串。 */
-const BASE = "/plugins/dsh-doubao-image-free";
+const BASE = "/plugins/dsh-image-free";
 
 const ROUTE_STATUS = `${BASE}/api/status`;
 const ROUTE_DOUBAO_DEVICE = `${BASE}/api/doubao/device`;

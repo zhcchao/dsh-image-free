@@ -31,7 +31,7 @@
  */
 
 window.__ModuleLoader__.load({
-  id: "dsh-doubao-image-free",
+  id: "dsh-image-free",
   chunk: "client.studio.js",
   factory: (require) => {
     var module = { exports: {} };
